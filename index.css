@@ -1,0 +1,318 @@
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#f5f5f5;
+}
+
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 80px;
+    background:#fff;
+}
+
+.logo{
+    font-size:30px;
+    font-weight:bold;
+    color:#005baa;
+}
+
+nav a{
+    text-decoration:none;
+    color:#333;
+    margin-left:30px;
+    font-weight:bold;
+}
+
+.hero{
+    height:550px;
+    display:flex;
+    align-items:center;
+    padding-left:150px;
+    color:#fff;
+    background:url("https://images.unsplash.com/photo-1477959858617-67f85cf4f1df") center/cover;
+}
+
+.hero h1{
+    font-size:55px;
+    margin-bottom:20px;
+}
+
+button{
+    padding:15px 35px;
+    background:#005baa;
+    color:#fff;
+    border:none;
+    cursor:pointer;
+}
+
+.services,
+.clients,
+.reviews{
+    padding:100px 150px;
+}
+
+.services p,
+.clients p,
+.reviews-subtitle{
+    color:#999;
+    margin-bottom:15px;
+}
+
+.services h2,
+.clients h2,
+.reviews h2{
+    font-size:48px;
+    margin-bottom:50px;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:25px;
+}
+
+.card{
+    position:relative;
+    height:250px;
+    background:url("https://images.unsplash.com/photo-1486406146926-c627a92ad1ab") center/cover;
+}
+
+.card::before{
+    content:"";
+    position:absolute;
+    top:0;
+    left:0;
+    right:0;
+    bottom:0;
+    background:rgba(0,0,0,.5);
+}
+
+.card span{
+    position:absolute;
+    left:20px;
+    bottom:20px;
+    color:#fff;
+    font-weight:bold;
+}
+
+.about{
+    display:flex;
+    justify-content:space-between;
+    padding:100px 150px;
+    background:#fff;
+}
+
+.about-left,
+.about-right{
+    width:45%;
+}
+
+.about-left h2{
+    font-size:50px;
+    margin:20px 0;
+}
+
+.about-left span{
+    color:#005baa;
+}
+
+.text{
+    color:#666;
+    line-height:1.8;
+}
+
+.about-right{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:20px;
+}
+
+.stat{
+    background:#f2f2f2;
+    padding:30px;
+}
+
+.stat h3{
+    font-size:50px;
+    margin-bottom:15px;
+}
+
+.stat p{
+    margin-bottom:20px;
+}
+
+.stat a{
+    color:#005baa;
+}
+
+.active{
+    background:#005baa;
+    color:#fff;
+}
+
+.active a{
+    color:#fff;
+}
+
+.logos{
+    display:flex;
+    justify-content:space-between;
+}
+
+.logo-item{
+    font-size:42px;
+    color:#777;
+    font-weight:bold;
+}
+
+.review-card{
+    background:#f2f2f2;
+    padding:40px;
+}
+
+.review-card p{
+    color:#666;
+    line-height:1.8;
+    margin-bottom:30px;
+}
+
+.review-author{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.review-author img{
+    width:60px;
+    height:60px;
+    border-radius:50%;
+}
+
+.review-author span{
+    color:#777;
+    font-size:14px;
+}
+
+.review-bottom{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-top:30px;
+}
+
+.dots{
+    display:flex;
+    gap:10px;
+}
+
+.dot{
+    width:8px;
+    height:8px;
+    border-radius:50%;
+    background:#9fc4e7;
+}
+
+.dot.active{
+    background:#005baa;
+}
+
+.arrows{
+    display:flex;
+}
+
+.arrow{
+    width:50px;
+    height:50px;
+    border:none;
+    cursor:pointer;
+}
+
+.left{
+    background:#dcecf8;
+}
+
+.right{
+    background:#005baa;
+    color:#fff;
+}
+
+.contact{
+    padding:100px 150px;
+    color:#fff;
+    background:
+    linear-gradient(rgba(0,0,0,.7),rgba(0,0,0,.7)),
+    url("https://images.unsplash.com/photo-1477959858617-67f85cf4f1df") center/cover;
+}
+
+.contact-wrap{
+    display:flex;
+    justify-content:space-between;
+    gap:80px;
+}
+
+.contact-left{
+    width:40%;
+}
+
+.contact-right{
+    width:55%;
+}
+
+.contact-left h2{
+    font-size:50px;
+    margin-bottom:20px;
+}
+
+.contact-left p{
+    color:#ddd;
+    margin-bottom:30px;
+}
+
+.contact-info{
+    display:flex;
+    gap:30px;
+}
+
+.form-row{
+    display:flex;
+    gap:20px;
+}
+
+input,
+textarea{
+    width:100%;
+    padding:12px 0;
+    margin-bottom:25px;
+    background:transparent;
+    border:none;
+    border-bottom:1px solid rgba(255,255,255,.5);
+    color:#fff;
+}
+
+textarea{
+    height:100px;
+    resize:none;
+}
+
+input::placeholder,
+textarea::placeholder{
+    color:#ccc;
+}
+
+.footer{
+    display:flex;
+    justify-content:space-between;
+    padding:20px 150px;
+    background:#fff;
+    color:#777;
+    font-size:14px;
+}
+
